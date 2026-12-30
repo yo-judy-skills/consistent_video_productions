@@ -1,0 +1,8 @@
+name: "consistent_video_productions"
+title: "Video Production and Prompt Handoff"
+description: "Produce narrated or animated videos, or a professional prompt and handoff package for one, and use it for documentary chapters, animated shorts, reference video comparisons or a prompt for another agent or tool."
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
