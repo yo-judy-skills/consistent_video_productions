@@ -47,4 +47,4 @@ The protocol was verified against real production failures: generated samples th
 - Quota, model behavior, and tool capabilities change; verify current limits before each production.
 
 ## Authorship and Rights
-Copyright (c) 2026 Yo and Judy Garland. All rights reserved. See `LICENSE` and `NOTICE.md`. Publication does not grant an open-source license.
+Copyright (c) 2026 Yo and Judy Garland. Licensed under the MIT License. See `LICENSE` and `NOTICE.md`.
